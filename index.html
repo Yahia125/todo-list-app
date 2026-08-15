@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <h1 class="header-title">To-Do List</h1>
+    </header>
+
+    <main class="main-card">
+        <h2>Task Manager</h2>
+        <p>Organize your daily workflow</p>
+        <div class="new-task">
+            <input required class="input-task" type="text" id="input-task" placeholder="Add a new task...">
+            <button onclick="addTask()" class="add-task-btn" id="add-btn">Add Task</button>
+        </div>
+        <div class="task-status">
+            <button onclick="showAll()" id="all-btn">All</button>
+            <button onclick="showActive()" id="active-btn">Active</button>
+            <button onclick="showCompleted()" id="completed-btn">Completed</button>
+        </div>
+        <div class="tasks">
+
+        </div>
+        <div class="clear-information">
+            <p id="number-of-items">0 items left</p>
+            <button onclick="clearCompleted()" class="clear-btn" id="clear-btn">Clear Completed</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
